@@ -1,0 +1,30 @@
+{
+  "accountAssociation": {
+    "header": "",
+    "payload": "",
+    "signature": ""
+  },
+  "frame": {
+    "version": "1",
+    "name": "PetPal",
+    "subtitle": "Built with Zara",
+    "description": "PetPal is a Base Mini App built with Zara.",
+    "iconUrl": "https://0co.to/images/zara-2.png",
+    "homeUrl": "https://b9d46b7665574b6eb6ca67f5d01f6538-qrpq-noyy1vk0e-vistara.vercel.app",
+    "splashImageUrl": "https://b9d46b7665574b6eb6ca67f5d01f6538-qrpq-noyy1vk0e-vistara.vercel.app/splash.png",
+    "splashBackgroundColor": "#000000",
+    "heroImageUrl": "https://b9d46b7665574b6eb6ca67f5d01f6538-qrpq-noyy1vk0e-vistara.vercel.app/image.png",
+    "tagline": "PetPal",
+    "screenshotUrls": [
+      "https://b9d46b7665574b6eb6ca67f5d01f6538-qrpq-noyy1vk0e-vistara.vercel.app/screenshot.png",
+      "https://b9d46b7665574b6eb6ca67f5d01f6538-qrpq-noyy1vk0e-vistara.vercel.app/screenshot.png"
+    ],
+    "primaryCategory": "social",
+    "tags": [
+      "base",
+      "miniapp",
+      "onchainkit"
+    ],
+    "webhookUrl": "https://b9d46b7665574b6eb6ca67f5d01f6538-qrpq-noyy1vk0e-vistara.vercel.app/api/webhook"
+  }
+}
